@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الوحدة الثانية - سِرُّ النَّجَاحِ | Standard 7 Arabic Summary</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&family=Manjari:wght@400;700&family=Playfair+Display:wght@400;700&family=Noto+Sans+Malayalam:wght@400;700&display=swap');
+        :root { --primary:#1a5f4a; --secondary:#2d8a6e; --accent:#e8f5e9; --gold:#c9a227; --text-dark:#1a1a1a; --border:#c8e6c9; }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Georgia','Playfair Display',serif; background:linear-gradient(135deg,#f0f7f4 0%,#e8f5e9 50%,#f5f9f7 100%); color:var(--text-dark); line-height:1.8; padding:20px; min-height:100vh; }
+        .pdf-download-bar { position:sticky; top:0; z-index:1000; background:linear-gradient(90deg,#0d3d30 0%,#1a5f4a 100%); padding:14px 20px; display:flex; justify-content:center; align-items:center; gap:15px; box-shadow:0 4px 15px rgba(0,0,0,0.25); margin:-20px -20px 20px -20px; }
+        .pdf-btn { background:#c9a227; color:#1a1a1a; border:none; padding:12px 28px; font-size:1.05rem; font-weight:700; border-radius:30px; cursor:pointer; display:inline-flex; align-items:center; gap:10px; transition:all 0.3s; font-family:'Georgia',serif; box-shadow:0 4px 12px rgba(201,162,39,0.4); }
+        .pdf-btn:hover { background:#e0b83a; transform:translateY(-2px); }
+        .pdf-hint { color:rgba(255,255,255,0.85); font-size:0.9rem; font-family:'Manjari',sans-serif; }
+        @page { size:A4; margin:1.4cm 1.2cm 1.6cm 1.2cm; }
+        @media print {
+            * { -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; }
+            .pdf-download-bar,nav,footer { display:none !important; }
+            html,body { background:#fff !important; padding:0 !important; margin:0 !important; font-size:11pt; line-height:1.55; }
+            .container { box-shadow:none !important; border-radius:0 !important; max-width:100% !important; margin:0 !important; }
+            header { background:#1a5f4a !important; color:white !important; padding:22px 18px !important; page-break-after:avoid; }
+            header h1 { font-size:22pt !important; }
+            .content { padding:8px 6px 20px !important; }
+            section { margin-bottom:22px !important; page-break-inside:avoid; }
+            .section-title { font-size:14pt !important; border-bottom:2px solid #c9a227 !important; page-break-after:avoid; }
+            .card { break-inside:avoid; page-break-inside:avoid; box-shadow:none !important; border:1px solid #c8e6c9 !important; padding:12px 14px !important; margin-bottom:10px !important; }
+            .answer { background:#e8f5e9 !important; border-right:4px solid #2d8a6e !important; padding:8px 12px !important; }
+            .arabic { font-size:12pt !important; line-height:1.75 !important; }
+            .english,.malayalam { font-size:9.5pt !important; }
+            table { break-inside:avoid; font-size:9pt !important; box-shadow:none !important; }
+            th { background:#1a5f4a !important; color:white !important; padding:8px 6px !important; }
+            td { padding:6px 5px !important; }
+            .note { page-break-inside:avoid; }
+            h3 { font-size:12pt !important; page-break-after:avoid; }
+        }
+        .container { max-width:1100px; margin:0 auto; background:white; border-radius:20px; box-shadow:0 15px 50px rgba(26,95,74,0.15); overflow:hidden; }
+        header { background:linear-gradient(135deg,#1a5f4a 0%,#2d8a6e 100%); color:white; padding:40px 30px; text-align:center; }
+        header h1 { font-family:'Noto Naskh Arabic','Amiri',serif; font-size:2.6rem; font-weight:700; margin-bottom:10px; }
+        header .subtitle { font-family:'Playfair Display',Georgia,serif; font-size:1.25rem; opacity:0.95; margin-bottom:6px; }
+        header .mal { font-family:'Manjari','Noto Sans Malayalam',sans-serif; font-size:1.05rem; opacity:0.9; }
+        nav { background:#0d3d30; padding:12px 20px; display:flex; flex-wrap:wrap; justify-content:center; gap:10px; }
+        nav a { color:white; text-decoration:none; padding:8px 16px; border-radius:20px; font-size:0.95rem; background:rgba(255,255,255,0.1); transition:all 0.3s; }
+        nav a:hover { background:var(--gold); color:#1a1a1a; }
+        .content { padding:30px 40px 50px; }
+        section { margin-bottom:45px; scroll-margin-top:20px; }
+        .section-title { font-family:'Noto Naskh Arabic','Amiri',serif; font-size:1.8rem; color:var(--primary); border-bottom:3px solid var(--gold); padding-bottom:10px; margin-bottom:22px; display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+        .section-title .en { font-family:'Playfair Display',Georgia,serif; font-size:1.05rem; color:#555; font-weight:400; }
+        .section-title .ml { font-family:'Manjari',sans-serif; font-size:0.95rem; color:#666; }
+        .card { background:#fff; border:1px solid var(--border); border-radius:16px; padding:20px 22px; margin-bottom:18px; box-shadow:0 4px 15px rgba(0,0,0,0.04); }
+        .q-num { display:inline-block; background:var(--primary); color:white; width:30px; height:30px; border-radius:50%; text-align:center; line-height:30px; font-weight:bold; margin-left:8px; font-size:0.9rem; }
+        .arabic { font-family:'Noto Naskh Arabic','Amiri',serif; font-size:1.2rem; font-weight:700; direction:rtl; line-height:1.95; color:#0d3d30; }
+        .english { font-family:'Playfair Display',Georgia,serif; font-size:1.02rem; color:#333; margin:6px 0; direction:ltr; text-align:left; }
+        .malayalam { font-family:'Manjari','Noto Sans Malayalam',sans-serif; font-size:1.02rem; color:#444; margin:5px 0; direction:ltr; text-align:left; }
+        .answer { background:#e8f5e9; border-right:5px solid var(--secondary); padding:12px 16px; border-radius:0 12px 12px 0; margin-top:10px; }
+        table { width:100%; border-collapse:collapse; margin:16px 0; font-size:0.95rem; border-radius:12px; overflow:hidden; box-shadow:0 2px 10px rgba(0,0,0,0.05); }
+        th { background:var(--primary); color:white; padding:12px 10px; font-family:'Noto Naskh Arabic',Amiri,serif; font-weight:700; }
+        td { padding:10px; border-bottom:1px solid #e0e0e0; vertical-align:middle; }
+        tr:nth-child(even) { background:#f9fdfb; }
+        .vocab-ar { font-family:'Noto Naskh Arabic',Amiri,serif; font-weight:700; font-size:1.1rem; color:#0d3d30; }
+        .note { background:#fff8e1; border-right:4px solid #ffc107; padding:14px 18px; border-radius:0 10px 10px 0; margin:14px 0; font-size:0.95rem; }
+        h3 { font-family:'Noto Naskh Arabic',Amiri,serif; color:var(--secondary); margin:22px 0 12px; font-size:1.35rem; }
+        footer { background:#0d3d30; color:white; text-align:center; padding:22px; font-size:0.95rem; }
+        @media (max-width:768px) { .content { padding:18px 12px; } header h1 { font-size:1.9rem; } .section-title { font-size:1.4rem; } }
+    </style>
+</head>
+<body>
+    <div class="pdf-download-bar">
+        <button class="pdf-btn" onclick="window.print()" title="Download / Print as PDF">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            Download as PDF / PDF ആയി ഡൗൺലോഡ് ചെയ്യുക
+        </button>
+        <span class="pdf-hint">Print → Save as PDF തിരഞ്ഞെടുക്കുക</span>
+    </div>
+    <div class="container">
+        <header>
+            <h1>الْوَحْدَةُ الثَّانِيَةُ</h1>
+            <div class="subtitle">سِرُّ النَّجَاحِ</div>
+            <div class="subtitle">The Secret of Success</div>
+            <div class="mal">വിജയത്തിന്റെ രഹസ്യം | Standard 7 - Arabic · Unit 2</div>
+        </header>
+        <nav>
+            <a href="#observe">نلاحظ</a>
+            <a href="#carrier">حمال الأحلام</a>
+            <a href="#hawking">ستيفن هوكينج</a>
+            <a href="#moon">سيدات القمر</a>
+            <a href="#ghanim">غانم المفتاح</a>
+            <a href="#children">نحن أطفال صغار</a>
+            <a href="#vocab">المفردات</a>
+        </nav>
+        <div class="content">
+
+            <!-- Observe -->
+            <section id="observe">
+                <h2 class="section-title">نُلَاحِظُ وَنَتَنَاقَشُ <span class="en">| Observe & Discuss</span> <span class="ml">| നിരീക്ഷിക്കുകയും ചർച്ച ചെയ്യുകയും</span></h2>
+                
+                <div class="card">
+                    <span class="q-num">١</span>
+                    <p class="arabic">مَاذَا يَفْعَلُ الْأَوْلَادُ فِي الصُّورَةِ؟</p>
+                    <p class="english">What are the children doing in the picture?</p>
+                    <p class="malayalam">ചിത്രത്തിൽ കുട്ടികൾ എന്താണ് ചെയ്യുന്നത്?</p>
+                    <div class="answer">
+                        <p class="arabic">يَلْعَبُ الْأَوْلَادُ كُرَةَ السَّلَّةِ مَعًا فِي الْمَلْعَبِ.</p>
+                        <p class="english">The children are playing basketball together on the court.</p>
+                        <p class="malayalam">കുട്ടികൾ കോർട്ടിൽ ഒരുമിച്ച് ബാസ്കറ്റ്ബോൾ കളിക്കുന്നു.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <span class="q-num">٢</span>
+                    <p class="arabic">مَا الشَّيْءُ الْمُمَيَّزُ فِي أَحَدِ اللَّاعِبِينَ؟</p>
+                    <p class="english">What is special about one of the players?</p>
+                    <p class="malayalam">ഒരു കളിക്കാരനിൽ പ്രത്യേകമായത് എന്താണ്?</p>
+                    <div class="answer">
+                        <p class="arabic">أَحَدُ الْأَوْلَادِ يَجْلِسُ عَلَى كُرْسِيٍّ مُتَحَرِّكٍ.</p>
+                        <p class="english">One of the boys is using a wheelchair.</p>
+                        <p class="malayalam">ഒരു കുട്ടി വീൽചെയറിൽ ഇരിക്കുന്നു.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <span class="q-num">٣</span>
+                    <p class="arabic">هَلْ مَنَعَتِ الْإِعَاقَةُ الْوَلَدَ مِنَ اللَّعْبِ؟</p>
+                    <p class="english">Did the disability stop the student from playing?</p>
+                    <p class="malayalam">വൈകല്യം ആ കുട്ടിയെ കളിക്കുന്നതിൽ നിന്ന് തടഞ്ഞോ?</p>
+                    <div class="answer">
+                        <p class="arabic">لَا، بَلْ لَدَيْهِ الْإِرَادَةُ وَالْعَزِيمَةُ لِيَلْعَبَ مَعَ أَصْحَابِهِ.</p>
+                        <p class="english">No. He has the will and determination to play with his friends.</p>
+                        <p class="malayalam">ഇല്ല. അവന് സുഹൃത്തുക്കളോടൊപ്പം കളിക്കാൻ ഇച്ഛാശക്തിയും ദൃഢനിശ്ചയവും ഉണ്ട്.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <span class="q-num">٤</span>
+                    <p class="arabic">كَيْفَ يُعَامِلُ الْأَصْدِقَاءُ زَمِيلَهُمْ فِي الصُّورَةِ؟</p>
+                    <p class="english">How are the friends treating their classmate in the picture?</p>
+                    <p class="malayalam">ചിത്രത്തിൽ സുഹൃത്തുക്കൾ അവരുടെ സഹപാഠിയോട് എങ്ങനെ പെരുമാറുന്നു?</p>
+                    <div class="answer">
+                        <p class="arabic">يَتَعَامَلُونَ مَعَهُ بِحُبٍّ وَتَعَاوُنٍ.</p>
+                        <p class="english">They treat him with love and cooperation.</p>
+                        <p class="malayalam">അവർ അവനോട് സ്നേഹത്തോടെയും സഹകരണത്തോടെയും പെരുമാറുന്നു.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <span class="q-num">٥</span>
+                    <p class="arabic">مَاذَا تَقُولُ لَنَا هَذِهِ الصُّورَةُ؟</p>
+                    <p class="english">What is this picture telling us?</p>
+                    <p class="malayalam">ഈ ചിത്രം നമ്മോട് എന്താണ് പറയുന്നത്?</p>
+                    <div class="answer">
+                        <p class="arabic">أَنَّ الْإِرَادَةَ وَالتَّعَاوُنَ هُمَا سِرُّ النَّجَاحِ.</p>
+                        <p class="english">Willpower and cooperation are the secret of success.</p>
+                        <p class="malayalam">ഇച്ഛാശക്തിയും സഹകരണവുമാണ് വിജയത്തിന്റെ രഹസ്യം.</p>
+                    </div>
+                </div>
+                <div class="note">
+                    <p class="arabic">«التَّضَامُنُ مَعَ ذَوِي الْقُدْرَاتِ الْمُخْتَلِفَةِ (أَصْحَابُ الْهِمَمِ) مِنْ أَسْمَى عَلَامَاتِ الْإِنْسَانِيَّةِ.»</p>
+                    <p class="english">Solidarity with people of different abilities (People of Determination) is one of the highest signs of humanity.</p>
+                    <p class="malayalam">വ്യത്യസ്ത ശേഷിയുള്ളവരോടുള്ള (അസ്ഹാബുൽ ഹിമം) ഐക്യദാർഢ്യം മനുഷ്യത്വത്തിന്റെ ഏറ്റവും ഉയർന്ന അടയാളങ്ങളിലൊന്നാണ്.</p>
+                </div>
+            </section>
+
+            <!-- Carrier of Dreams -->
+            <section id="carrier">
+                <h2 class="section-title">حَمَّالُ الْأَحْلَامِ <span class="en">| Carrier of Dreams</span> <span class="ml">| സ്വപ്നങ്ങളുടെ വാഹകൻ</span></h2>
+                <div class="card">
+                    <p class="arabic">الْكُرْسِيُّ الْمُتَحَرِّكُ يُسَاعِدُ أَصْحَابَ الْهِمَمِ وَكِبَارَ السِّنِّ وَالْمَرْضَى عَلَى التَّنَقُّلِ. الْكُرْسِيُّ الْعَصْرِيُّ خَفِيفُ الْوَزْنِ، قَابِلٌ لِلطَّيِّ، وَيَعْمَلُ بِالطَّاقَةِ الْكَهْرَبَائِيَّةِ.</p>
+                    <p class="english">The wheelchair helps People of Determination, the elderly and patients to move. Modern wheelchairs are lightweight, foldable and electric-powered.</p>
+                    <p class="malayalam">വീൽചെയർ വ്യത്യസ്ത ശേഷിയുള്ളവർക്കും പ്രായമായവർക്കും രോഗികൾക്കും സഞ്ചരിക്കാൻ സഹായിക്കുന്നു. ആധുനിക വീൽചെയറുകൾ ഭാരം കുറഞ്ഞതും മടക്കാവുന്നതും വൈദ്യുതിയിൽ പ്രവർത്തിക്കുന്നതുമാണ്.</p>
+                </div>
+                <h3>أسئلة</h3>
+                <div class="card">
+                    <span class="q-num">١</span>
+                    <p class="arabic">لِمَاذَا يَسْتَعْمِلُ النَّاسُ الْكُرْسِيَّ الْمُتَحَرِّكَ؟</p>
+                    <p class="english">Why do people use a wheelchair?</p>
+                    <p class="malayalam">ആളുകൾ വീൽചെയർ ഉപയോഗിക്കുന്നത് എന്തുകൊണ്ട്?</p>
+                    <div class="answer">
+                        <p class="arabic">لِلْمُسَاعَدَةِ عَلَى التَّنَقُّلِ وَالْحَرَكَةِ بِسُهُولَةٍ لِمَنْ لَا يَسْتَطِيعُ الْمَشْيَ.</p>
+                        <p class="english">To help those who cannot walk move around and travel easily.</p>
+                        <p class="malayalam">നടക്കാൻ കഴിയാത്തവർക്ക് എളുപ്പത്തിൽ സഞ്ചരിക്കാനും നീങ്ങാനും സഹായിക്കാൻ.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <span class="q-num">٢</span>
+                    <p class="arabic">هَلْ تَعْرِفُونَ مَنْ يَسْتَخْدِمُ الْكُرْسِيَّ الْمُتَحَرِّكَ؟</p>
+                    <p class="english">Do you know who uses a wheelchair?</p>
+                    <p class="malayalam">വീൽചെയർ ആരാണ് ഉപയോഗിക്കുന്നതെന്ന് നിങ്ങൾക്കറിയാമോ?</p>
+                    <div class="answer">
+                        <p class="arabic">نَعَمْ، يَسْتَخْدِمُهُ أَصْحَابُ الْهِمَمِ، وَكِبَارُ السِّنِّ، وَالْمَرْضَى.</p>
+                        <p class="english">Yes, it is used by People of Determination, the elderly, and patients.</p>
+                        <p class="malayalam">അതെ, വ്യത്യസ്ത ശേഷിയുള്ളവർ, പ്രായമായവർ, രോഗികൾ എന്നിവർ ഉപയോഗിക്കുന്നു.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <span class="q-num">٣</span>
+                    <p class="arabic">مَا مِيزَاتُ الْكُرْسِيِّ الْمُتَحَرِّكِ الْعَصْرِيِّ؟</p>
+                    <p class="english">What are the features of a modern wheelchair?</p>
+                    <p class="malayalam">ആധുനിക വീൽചെയറിന്റെ സവിശേഷതകൾ എന്തൊക്കെയാണ്?</p>
+                    <div class="answer">
+                        <p class="arabic">خَفِيفُ الْوَزْنِ، قَابِلٌ لِلطَّيِّ، وَيَعْمَلُ بِالطَّاقَةِ الْكَهْرَبَائِيَّةِ لِيَسْهُلَ التَّحَكُّمُ بِهِ.</p>
+                        <p class="english">It is lightweight, foldable, and runs on electric power for easy control.</p>
+                        <p class="malayalam">ഭാരം കുറഞ്ഞതും മടക്കാവുന്നതും എളുപ്പത്തിൽ നിയന്ത്രിക്കാൻ വൈദ്യുതിയിൽ പ്രവർത്തിക്കുന്നതുമാണ്.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <p class="arabic" style="font-style:italic;">«أَنَا كُرْسِيٌّ مُتَحَرِّكٌ. لِي دُولَابَانِ كَبِيرَانِ فِي الْخَلْفِ، وَدُولَابَانِ صَغِيرَانِ فِي الْأَمَامِ. تَرَانِي دَائِمًا فِي الْمُسْتَشْفَيَاتِ كَشَرِيكٍ دَائِمٍ لِلْمَرْضَى. تَعُودُ جُذُورِي إِلَى عَامِ ١٦٥٥م، عِنْدَمَا اخْتَرَعَنِي الْمُبْتَكِرُ "سْتِيفَانْ فَارِفْلَرْ". أَنَا الْعَوْنُ الَّذِي يَعْتَمِدُ عَلَيْهِ أَصْحَابُ الْهِمَمِ وَكِبَارُ السِّنِّ يَوْمِيًّا لِلتَّنَقُّلِ بِحُرِّيَّةٍ. فَقَدْ أَصْبَحْتُ الْآنَ خَفِيفَ الْوَزْنِ، قَابِلًا لِلطَّيِّ وَأَعْمَلُ بِالطَّاقَةِ الْكَهْرَبَائِيَّةِ.»</p>
+                    <p class="english">“I am a wheelchair. I have two large wheels in the back and two small wheels in the front. You always see me in hospitals as a constant companion to patients. My roots go back to the year 1655 AD, when the innovator ‘Stephen Farfler’ invented me. I am the support that people of determination and the elderly rely on daily to move around freely. Today, I have become lightweight, foldable, and powered by electricity.”</p>
+                    <p class="malayalam">“ഞാൻ ഒരു വീൽചെയർ ആണ്. പിന്നിൽ രണ്ട് വലിയ ചക്രങ്ങളും മുന്നിൽ രണ്ട് ചെറിയ ചക്രങ്ങളും ഉണ്ട്. രോഗികളുടെ നിരന്തര സഹചാരിയായി ആശുപത്രികളിൽ എന്നെ കാണാം. എന്റെ വേരുകൾ 1655-ലേക്ക് പോകുന്നു, അപ്പോൾ ‘സ്റ്റീഫൻ ഫാർഫ്ലർ’ എന്നെ കണ്ടുപിടിച്ചു. വ്യത്യസ്ത ശേഷിയുള്ളവരും പ്രായമായവരും സ്വതന്ത്രമായി സഞ്ചരിക്കാൻ ദിവസേന ആശ്രയിക്കുന്ന പിന്തുണയാണ് ഞാൻ. ഇന്ന് ഞാൻ ഭാരം കുറഞ്ഞതും മടക്കാവുന്നതും വൈദ്യുതിയിൽ പ്രവർത്തിക്കുന്നതുമായി മാറിയിരിക്കുന്നു.”</p>
+                </div>
+            </section>
+
+            <!-- Stephen Hawking -->
+            <section id="hawking">
+                <h2 class="section-title">سْتِيفِنْ هُوكِنْج <span class="en">| Stephen Hawking</span> <span class="ml">| സ്റ്റീഫൻ ഹോക്കിങ്</span></h2>
+                <div class="card">
+                    <p class="arabic">وُلِدَ سْتِيفِنْ هُوكِنْج فِي أُوكْسْفُورْدَ سَنَةَ ١٩٤٢. أَصِيبَ بِمَرَضٍ عَصَبِيٍّ وَصَارَ رَهِينَ الْكُرْسِيِّ الْمُتَحَرِّكِ. لَكِنَّهُ أَصْبَحَ عَالِمًا مَشْهُورًا فِي عِلْمِ الْفِيزِيَاءِ. مِنْ أَشْهَرِ كُتُبِهِ: «تَارِيخٌ مُوجَزٌ لِلزَّمَنِ» وَ«الْكَوْنُ فِي قِشْرَةِ جَوْزٍ». تُوُفِّيَ سَنَةَ ٢٠١٨.</p>
+                    <p class="english">Stephen Hawking was born in Oxford in 1942. He was afflicted with a neurological disease and became confined to a wheelchair. Yet he became a famous physicist. His most famous books include “A Brief History of Time” and “The Universe in a Nutshell”. He passed away in 2018.</p>
+                    <p class="malayalam">സ്റ്റീഫൻ ഹോക്കിങ് 1942-ൽ ഓക്സ്ഫോർഡിൽ ജനിച്ചു. നാഡീരോഗം ബാധിച്ച് വീൽചെയറിൽ ഒതുങ്ങി. എങ്കിലും അദ്ദേഹം പ്രശസ്ത ഭൗതികശാസ്ത്രജ്ഞനായി. പ്രശസ്ത പുസ്തകങ്ങൾ: «സമയത്തിന്റെ സംക്ഷിപ്ത ചരിത്രം», «കൊട്ടയിലെ പ്രപഞ്ചം». 2018-ൽ മരണമടഞ്ഞു.</p>
+                </div>
+                <div class="card" style="background:linear-gradient(180deg,#fff8e7,#fef3c7); border:2px solid #d4a017; max-width:520px; margin:0 auto;">
+                    <p class="arabic" style="text-align:center; font-size:1.25rem; color:#92400e; margin-bottom:12px;">الْبَيَانَاتُ الشَّخْصِيَّةُ — سْتِيفِنْ هُوكِنْج</p>
+                    <p class="english" style="text-align:center; font-size:0.9rem;">Personal Data Card — Stephen Hawking</p>
+                    <p class="malayalam" style="text-align:center; margin-bottom:14px;">വ്യക്തിഗത വിവര കാർഡ് — സ്റ്റീഫൻ ഹോക്കിങ്</p>
+                    <table style="box-shadow:none; font-size:0.95rem;">
+                        <tbody>
+                            <tr><td class="vocab-ar" style="width:40%;">الِاسْمُ الْكَامِلُ</td><td>سْتِيفِنْ هُوكِنْج</td></tr>
+                            <tr><td class="vocab-ar">مَكَانُ الْوِلَادَةِ</td><td>أُوكْسْفُورْدْ</td></tr>
+                            <tr><td class="vocab-ar">تَارِيخُ الْمِيلَادِ</td><td>١٩٤٢ م</td></tr>
+                            <tr><td class="vocab-ar">اسْمُ الْوَالِدِ</td><td>فْرَانْكْ هُوكِنْجْ</td></tr>
+                            <tr><td class="vocab-ar">اسْمُ الْوَالِدَةِ</td><td>إِيزَابِيلْ هُوكِنْجْ</td></tr>
+                            <tr><td class="vocab-ar">الْجِنْسِيَّةُ</td><td>بَرِيطَانِيٌّ</td></tr>
+                            <tr><td class="vocab-ar">الْمُؤَلَّفَاتُ</td><td>تَارِيخٌ مُوجَزٌ لِلزَّمَنِ — الْكَوْنُ فِي قِشْرَةِ جَوْزٍ</td></tr>
+                            <tr><td class="vocab-ar">مَكَانُ الْوَفَاةِ</td><td>كَامْبِرِدْجْ</td></tr>
+                            <tr><td class="vocab-ar">تَارِيخُ الْوَفَاةِ</td><td>٢٠١٨ / ٠٣ / ١٤ م</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Ladies of the Moon -->
+            <section id="moon">
+                <h2 class="section-title">سَيِّدَاتُ الْقَمَرِ <span class="en">| Ladies of the Moon</span> <span class="ml">| ചന്ദ്രന്റെ സ്ത്രീകൾ</span></h2>
+                <div class="card">
+                    <p class="arabic">مُقَابَلَةٌ مَعَ الدُّكْتُورَةِ جُوخَةَ الْحَارِثِي، الْكَاتِبَةِ الْعُمَانِيَّةِ الَّتِي فَازَتْ بِجَائِزَةِ مَانْ بُوكَرْ الْعَالَمِيَّةِ عَنْ رِوَايَتِهَا «سَيِّدَاتُ الْقَمَرِ». تَعْمَلُ فِي الْجَامِعَةِ وَتُحِبُّ الْقِرَاءَةَ وَالسَّفَرَ.</p>
+                    <p class="english">Interview with Dr. Jokha Alharthi, the Omani writer who won the Man Booker International Prize for her novel “Celestial Bodies” (Ladies of the Moon). She works at the university and loves reading and travel.</p>
+                    <p class="malayalam">ഡോ. ജൂഖ അൽ-ഹാരിഥിയുമായുള്ള അഭിമുഖം. «സയ്യിദാതുൽ ഖമർ» എന്ന നോവലിന് മാൻ ബുക്കർ അന്താരാഷ്ട്ര അവാർഡ് നേടിയ ഒമാൻ എഴുത്തുകാരി. സർവകലാശാലയിൽ ജോലി ചെയ്യുന്നു; വായനയും യാത്രയും ഇഷ്ടപ്പെടുന്നു.</p>
+                </div>
+                <h3>نَسْتَخْرِجُ الْكَلِمَاتِ التَّهْذِيبِيَّةَ مِنَ الْمُقَابَلَةِ <span class="en" style="font-size:0.9rem;">| Extract polite expressions</span></h3>
+                <p class="malayalam" style="margin-bottom:12px;">അഭിമുഖത്തിൽ നിന്ന് മര്യാദയുള്ള പദങ്ങൾ എടുത്ത് എഴുതുക</p>
+                
+                <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:16px 0;">
+                    <div style="background:#dbeafe; border:2px solid #3b82f6; border-radius:12px; padding:10px 18px; font-family:'Noto Naskh Arabic',Amiri,serif; font-weight:700; font-size:1.1rem;">السَّلَامُ عَلَيْكُمْ</div>
+                    <div style="background:#dbeafe; border:2px solid #3b82f6; border-radius:12px; padding:10px 18px; font-family:'Noto Naskh Arabic',Amiri,serif; font-weight:700; font-size:1.1rem;">جَزَاكَ اللهُ خَيْرًا</div>
+                    <div style="background:#dbeafe; border:2px solid #3b82f6; border-radius:12px; padding:10px 18px; font-family:'Noto Naskh Arabic',Amiri,serif; font-weight:700; font-size:1.1rem;">شُكْرًا</div>
+                    <div style="background:#dbeafe; border:2px solid #3b82f6; border-radius:12px; padding:10px 18px; font-family:'Noto Naskh Arabic',Amiri,serif; font-weight:700; font-size:1.1rem;">مِنْ فَضْلِكِ</div>
+                    <div style="background:#dbeafe; border:2px solid #3b82f6; border-radius:12px; padding:10px 18px; font-family:'Noto Naskh Arabic',Amiri,serif; font-weight:700; font-size:1.1rem;">فُرْصَةٌ سَعِيدَةٌ</div>
+                    <div style="background:#dbeafe; border:2px solid #3b82f6; border-radius:12px; padding:10px 18px; font-family:'Noto Naskh Arabic',Amiri,serif; font-weight:700; font-size:1.1rem;">مَرْحَبًا بِكِ / أَهْلًا وَسَهْلًا</div>
+                    <div style="background:#dbeafe; border:2px solid #3b82f6; border-radius:12px; padding:10px 18px; font-family:'Noto Naskh Arabic',Amiri,serif; font-weight:700; font-size:1.1rem;">وَعَلَيْكُمُ السَّلَامُ</div>
+                    <div style="background:#dbeafe; border:2px solid #3b82f6; border-radius:12px; padding:10px 18px; font-family:'Noto Naskh Arabic',Amiri,serif; font-weight:700; font-size:1.1rem;">مَسْرُورٌ بِلِقَائِكِ</div>
+                    <div style="background:#dbeafe; border:2px solid #3b82f6; border-radius:12px; padding:10px 18px; font-family:'Noto Naskh Arabic',Amiri,serif; font-weight:700; font-size:1.1rem;">تَفَضَّلِي</div>
+                </div>
+                <table>
+                    <thead><tr><th>العربية</th><th>English</th><th>മലയാളം</th></tr></thead>
+                    <tbody>
+                        <tr><td class="vocab-ar">السَّلَامُ عَلَيْكُمْ</td><td>Peace be upon you</td><td>നിങ്ങൾക്ക് സമാധാനം</td></tr>
+                        <tr><td class="vocab-ar">جَزَاكَ اللهُ خَيْرًا</td><td>May Allah reward you with good</td><td>അല്ലാഹു നിങ്ങൾക്ക് നന്മ നൽകട്ടെ</td></tr>
+                        <tr><td class="vocab-ar">شُكْرًا</td><td>Thanks</td><td>നന്ദി</td></tr>
+                        <tr><td class="vocab-ar">مِنْ فَضْلِكِ</td><td>Please</td><td>ദയവായി</td></tr>
+                        <tr><td class="vocab-ar">فُرْصَةٌ سَعِيدَةٌ</td><td>Happy opportunity</td><td>സന്തോഷകരമായ അവസരം</td></tr>
+                        <tr><td class="vocab-ar">مَرْحَبًا بِكِ / أَهْلًا وَسَهْلًا</td><td>Welcome</td><td>സ്വാഗതം</td></tr>
+                        <tr><td class="vocab-ar">وَعَلَيْكُمُ السَّلَامُ</td><td>And peace be upon you</td><td>നിങ്ങൾക്കും സമാധാനം</td></tr>
+                        <tr><td class="vocab-ar">مَسْرُورٌ بِلِقَائِكِ</td><td>Happy to meet you</td><td>നിങ്ങളെ കണ്ടതിൽ സന്തോഷം</td></tr>
+                        <tr><td class="vocab-ar">تَفَضَّلِي</td><td>Please come in / Please</td><td>ദയവായി വരൂ</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Ghanim -->
+            <section id="ghanim">
+                <h2 class="section-title">غَانِمُ الْمِفْتَاحِ <span class="en">| Ghanim Al-Muftah</span> <span class="ml">| ഗാനിം അൽ-മിഫ്താഹ്</span></h2>
+                <div class="card">
+                    <p class="arabic">غَانِمُ الْمِفْتَاحِ شَابٌّ قَطَرِيٌّ وُلِدَ سَنَةَ ٢٠٠٢ بِحَالَةٍ صِحِّيَّةٍ نَادِرَةٍ. لَمْ يَسْتَسْلِمْ. أَنْشَأَ شَرِكَةَ «غَرِيسَا آيْسْ كْرِيمْ» وَأَصْبَحَ أَصْغَرَ رَائِدِ أَعْمَالٍ فِي قَطَرَ. شَارَكَ فِي مُؤْتَمَرِ NHCCE وَظَهَرَ فِي حَفْلِ افْتِتَاحِ كَأْسِ الْعَالَمِ ٢٠٢٢ مَعَ الْمُمَثِّلِ مُورْغَانْ فْرِيمَانْ.</p>
+                    <p class="english">Ghanim Al-Muftah is a Qatari youth born in 2002 with a rare health condition. He never gave up. He founded “Gharissa Ice Cream” and became the youngest entrepreneur in Qatar. He spoke at NHCCE and appeared in the opening ceremony of the 2022 World Cup with Morgan Freeman.</p>
+                    <p class="malayalam">ഗാനിം അൽ-മിഫ്താഹ് 2002-ൽ അപൂർവ ആരോഗ്യാവസ്ഥയോടെ ജനിച്ച ഖത്തർ യുവാവാണ്. അദ്ദേഹം ഒരിക്കലും കീഴടങ്ങിയില്ല. «ഗരീസാ ഐസ് ക്രീം» കമ്പനി സ്ഥാപിച്ച് ഖത്തറിലെ ഏറ്റവും പ്രായം കുറഞ്ഞ സംരംഭകനായി. NHCCE സമ്മേളനത്തിൽ പങ്കെടുത്തു; 2022 ലോകകപ്പ് ഉദ്ഘാടനത്തിൽ മോർഗൻ ഫ്രീമാനോടൊപ്പം പ്രത്യക്ഷപ്പെട്ടു.</p>
+                </div>
+                <h3>أسئلة عن غانم</h3>
+                <div class="card">
+                    <p class="arabic">مَا اسْمُكَ الْكَرِيمُ؟ — غَانِمُ الْمِفْتَاحِ</p>
+                    <p class="english">What is your good name? — Ghanim Al-Muftah</p>
+                    <p class="malayalam">നിങ്ങളുടെ നല്ല പേര് എന്താണ്? — ഗാനിം അൽ-മിഫ്താഹ്</p>
+                </div>
+                <div class="card">
+                    <p class="arabic">مَنْ وَرَاءَ هَذَا النَّجَاحِ؟ — الْإِرَادَةُ وَالْعَزِيمَةُ</p>
+                    <p class="english">Who is behind this success? — Willpower and determination</p>
+                    <p class="malayalam">ഈ വിജയത്തിന് പിന്നിൽ ആരാണ്? — ഇച്ഛാശക്തിയും ദൃഢനിശ്ചയവും</p>
+                </div>
+                <div class="card">
+                    <p class="arabic">مَتَى بَدَأْتَ شَرِكَتَكَ؟ — عِنْدَمَا كَانَ عُمْرِي ١٥ سَنَةً</p>
+                    <p class="english">When did you start your company? — When I was 15 years old</p>
+                    <p class="malayalam">നിങ്ങളുടെ കമ്പനി എപ്പോൾ ആരംഭിച്ചു? — 15 വയസ്സുള്ളപ്പോൾ</p>
+                </div>
+            </section>
+
+            <!-- We are Small Children -->
+            <section id="children">
+                <h2 class="section-title">نَحْنُ أَطْفَالٌ صِغَارٌ <span class="en">| We Are Small Children</span> <span class="ml">| ഞങ്ങൾ ചെറിയ കുട്ടികളാണ്</span></h2>
+                <div class="card">
+                    <p class="arabic">نَحْنُ أَطْفَالٌ صِغَارٌ نَشَاطٌ. نَعْمَلُ طُولَ النَّهَارِ بِسُرُورٍ وَاجْتِهَادٍ. نَعْتَنِي بِدُرُوسِنَا وَنِظَامِنَا.</p>
+                    <p class="english">We are small active children. We work all day with happiness and hard work. We take care of our lessons and discipline.</p>
+                    <p class="malayalam">ഞങ്ങൾ ചെറിയ സജീവ കുട്ടികളാണ്. പകൽ മുഴുവൻ സന്തോഷത്തോടെയും കഠിനാധ്വാനത്തോടെയും പ്രവർത്തിക്കുന്നു. പാഠങ്ങളും അച്ചടക്കവും ശ്രദ്ധിക്കുന്നു.</p>
+                </div>
+                <h3>نَقْرَأُ وَنُلَاحِظُ — كان / صار / أصبح</h3>
+                <p class="english">Observe the spider diagram: verbs كان / أصبح / صار in the center connected to nouns and adjectives.</p>
+                <p class="malayalam">സ്പൈഡർ ഡയഗ്രം നിരീക്ഷിക്കുക: മധ്യത്തിൽ كان / أصبح / صار, ചുറ്റും നാമങ്ങളും വിശേഷണങ്ങളും.</p>
+
+                <div class="card" style="background:#f0fdf4; text-align:center;">
+                    <p class="arabic" style="font-size:1.1rem; margin-bottom:10px;">الْكَلِمَاتُ الْمُتَّصِلَةُ:</p>
+                    <p class="arabic" style="font-size:1rem; line-height:2.1;">
+                        الْبُسْتَانُ · الْبَيْتُ · الْمَطَرُ · الْحِصَانُ · الْقِطَارُ · الْوَلَدُ · الطُّفَّاحُ · الْمَوْزُ · الْمَالُ · الْكِتَابُ · الْقَلَمُ · الْأَسَدُ
+                        <br>
+                        جَمِيلًا · نَظِيفٌ · رَائِعٌ · سَرِيعًا · كَبِيرٌ · طَوِيلٌ · لَذِيذًا · كَثِيرٌ · بَارِدٌ · جَدِيدًا · سَمِينٌ · صَغِيرٌ
+                    </p>
+                    <p class="english" style="font-size:0.9rem;">Nouns: garden, house, rain, horse, train, boy, apple, banana, money, book, pen, lion</p>
+                    <p class="malayalam" style="font-size:0.9rem;">നാമങ്ങൾ: തോട്ടം, വീട്, മഴ, കുതിര, ട്രെയിൻ, കുട്ടി, ആപ്പിൾ, വാഴപ്പഴം, പണം, പുസ്തകം, പേന, സിംഹം</p>
+                    <p class="english" style="font-size:0.9rem;">Adjectives: beautiful, clean, wonderful, fast, big, tall, delicious, many, cold, new, fat, small</p>
+                    <p class="malayalam" style="font-size:0.9rem;">വിശേഷണങ്ങൾ: സുന്ദരം, വൃത്തിയുള്ള, അത്ഭുതകരം, വേഗതയുള്ള, വലിയ, ഉയരമുള്ള, രുചികരം, ധാരാളം, തണുപ്പ്, പുതിയ, തടിച്ച, ചെറിയ</p>
+                </div>
+
+                <h3>كَانَ</h3>
+                <div class="card" style="background:#ecfdf5; border-right:5px solid #10b981;">
+                    <p class="arabic">كَانَ الْبُسْتَانُ جَمِيلًا &nbsp;·&nbsp; كَانَ الْبَيْتُ جَمِيلًا &nbsp;·&nbsp; كَانَ الْحِصَانُ سَرِيعًا</p>
+                    <p class="arabic">كَانَ الْقِطَارُ سَرِيعًا &nbsp;·&nbsp; كَانَ الطُّفَّاحُ لَذِيذًا &nbsp;·&nbsp; كَانَ الْمَوْزُ لَذِيذًا</p>
+                    <p class="arabic">كَانَ الْكِتَابُ جَدِيدًا &nbsp;·&nbsp; كَانَ الْقَلَمُ جَدِيدًا</p>
+                    <p class="english">The garden was beautiful · The house was beautiful · The horse was fast · The train was fast · The apple was delicious · The banana was delicious · The book was new · The pen was new</p>
+                    <p class="malayalam">തോട്ടം സുന്ദരമായിരുന്നു · വീട് സുന്ദരമായിരുന്നു · കുതിര വേഗതയുള്ളതായിരുന്നു · ട്രെയിൻ വേഗതയുള്ളതായിരുന്നു · ആപ്പിൾ രുചികരമായിരുന്നു · വാഴപ്പഴം രുചികരമായിരുന്നു · പുസ്തകം പുതിയതായിരുന്നു · പേന പുതിയതായിരുന്നു</p>
+                </div>
+
+                <h3>صَارَ</h3>
+                <div class="card" style="background:#eff6ff; border-right:5px solid #3b82f6;">
+                    <p class="arabic">صَارَ الْبُسْتَانُ جَمِيلًا &nbsp;·&nbsp; صَارَ الْبَيْتُ جَمِيلًا &nbsp;·&nbsp; صَارَ الْحِصَانُ سَرِيعًا</p>
+                    <p class="arabic">صَارَ الْقِطَارُ سَرِيعًا &nbsp;·&nbsp; صَارَ الطُّفَّاحُ لَذِيذًا &nbsp;·&nbsp; صَارَ الْمَوْزُ لَذِيذًا</p>
+                    <p class="arabic">صَارَ الْكِتَابُ جَدِيدًا &nbsp;·&nbsp; صَارَ الْقَلَمُ جَدِيدًا</p>
+                    <p class="english">The garden became beautiful · The house became beautiful · The horse became fast · The train became fast · The apple became delicious · The banana became delicious · The book became new · The pen became new</p>
+                    <p class="malayalam">തോട്ടം സുന്ദരമായി മാറി · വീട് സുന്ദരമായി മാറി · കുതിര വേഗതയുള്ളതായി മാറി · ട്രെയിൻ വേഗതയുള്ളതായി മാറി · ആപ്പിൾ രുചികരമായി മാറി · വാഴപ്പഴം രുചികരമായി മാറി · പുസ്തകം പുതിയതായി മാറി · പേന പുതിയതായി മാറി</p>
+                </div>
+
+                <h3>أَصْبَحَ</h3>
+                <div class="card" style="background:#fef3c7; border-right:5px solid #f59e0b;">
+                    <p class="arabic">أَصْبَحَ الْبُسْتَانُ جَمِيلًا &nbsp;·&nbsp; أَصْبَحَ الْبَيْتُ جَمِيلًا &nbsp;·&nbsp; أَصْبَحَ الْحِصَانُ سَرِيعًا</p>
+                    <p class="arabic">أَصْبَحَ الْقِطَارُ سَرِيعًا &nbsp;·&nbsp; أَصْبَحَ الطُّفَّاحُ لَذِيذًا &nbsp;·&nbsp; أَصْبَحَ الْمَوْزُ لَذِيذًا</p>
+                    <p class="arabic">أَصْبَحَ الْكِتَابُ جَدِيدًا &nbsp;·&nbsp; أَصْبَحَ الْقَلَمُ جَدِيدًا</p>
+                    <p class="english">The garden became beautiful · The house became beautiful · The horse became fast · The train became fast · The apple became delicious · The banana became delicious · The book became new · The pen became new</p>
+                    <p class="malayalam">തോട്ടം സുന്ദരമായി · വീട് സുന്ദരമായി · കുതിര വേഗതയുള്ളതായി · ട്രെയിൻ വേഗതയുള്ളതായി · ആപ്പിൾ രുചികരമായി · വാഴപ്പഴം രുചികരമായി · പുസ്തകം പുതിയതായി · പേന പുതിയതായി</p>
+                </div>
+            </section>
+
+            <!-- Vocabulary -->
+            <section id="vocab">
+                <h2 class="section-title">الْمُفْرَدَاتُ الْمُهِمَّةُ <span class="en">| Key Vocabulary</span> <span class="ml">| പ്രധാന പദാവലി</span></h2>
+                <table>
+                    <thead><tr><th>العربية</th><th>English</th><th>മലയാളം</th></tr></thead>
+                    <tbody>
+                        <tr><td class="vocab-ar">سِرُّ النَّجَاحِ</td><td>secret of success</td><td>വിജയത്തിന്റെ രഹസ്യം</td></tr>
+                        <tr><td class="vocab-ar">الْإِرَادَةُ</td><td>willpower</td><td>ഇച്ഛാശക്തി</td></tr>
+                        <tr><td class="vocab-ar">الْعَزِيمَةُ</td><td>determination</td><td>ദൃഢനിശ്ചയം</td></tr>
+                        <tr><td class="vocab-ar">التَّعَاوُنُ</td><td>cooperation</td><td>സഹകരണം</td></tr>
+                        <tr><td class="vocab-ar">أَصْحَابُ الْهِمَمِ</td><td>People of Determination</td><td>വ്യത്യസ്ത ശേഷിയുള്ളവർ</td></tr>
+                        <tr><td class="vocab-ar">كُرْسِيٌّ مُتَحَرِّكٌ</td><td>wheelchair</td><td>വീൽചെയർ</td></tr>
+                        <tr><td class="vocab-ar">حَمَّالُ الْأَحْلَامِ</td><td>carrier of dreams</td><td>സ്വപ്നങ്ങളുടെ വാഹകൻ</td></tr>
+                        <tr><td class="vocab-ar">قُدْوَةٌ</td><td>role model</td><td>മാതൃക</td></tr>
+                        <tr><td class="vocab-ar">الْمُثَابَرَةُ</td><td>perseverance</td><td>കഠിനാധ്വാനം</td></tr>
+                        <tr><td class="vocab-ar">جَائِزَةٌ</td><td>award</td><td>അവാർഡ്</td></tr>
+                        <tr><td class="vocab-ar">رَهِينٌ</td><td>confined</td><td>ബന്ധിതൻ</td></tr>
+                        <tr><td class="vocab-ar">مَرَضٌ عَصَبِيٌّ</td><td>neurological disease</td><td>നാഡീരോഗം</td></tr>
+                        <tr><td class="vocab-ar">عَالِمٌ</td><td>scientist</td><td>ശാസ്ത്രജ്ഞൻ</td></tr>
+                        <tr><td class="vocab-ar">تُوُفِّيَ</td><td>passed away</td><td>മരണമടഞ്ഞു</td></tr>
+                        <tr><td class="vocab-ar">رَائِدُ أَعْمَالٍ</td><td>entrepreneur</td><td>സംരംഭകൻ</td></tr>
+                        <tr><td class="vocab-ar">نَشَاطٌ</td><td>active</td><td>സജീവം</td></tr>
+                        <tr><td class="vocab-ar">اجْتِهَادٌ</td><td>hard work</td><td>കഠിനാധ്വാനം</td></tr>
+                        <tr><td class="vocab-ar">نِظَامٌ</td><td>discipline</td><td>അച്ചടക്കം</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <div class="note" style="margin-top:35px;">
+                <p class="arabic" style="font-size:1.1rem;"><strong>خُلَاصَةُ الْوَحْدَةِ:</strong> الْإِرَادَةُ وَالتَّعَاوُنُ وَالْمُثَابَرَةُ هِيَ سِرُّ النَّجَاحِ. الْإِعَاقَةُ لَا تَمْنَعُ الْإِنْسَانَ مِنْ تَحْقِيقِ أَحْلَامِهِ إِذَا كَانَتْ لَدَيْهِ عَزِيمَةٌ قَوِيَّةٌ.</p>
+                <p class="english">Unit Summary: Willpower, cooperation and perseverance are the secret of success. Disability does not prevent a person from achieving dreams when there is strong determination.</p>
+                <p class="malayalam">യൂണിറ്റ് സംഗ്രഹം: ഇച്ഛാശക്തി, സഹകരണം, കഠിനാധ്വാനം എന്നിവയാണ് വിജയത്തിന്റെ രഹസ്യം. ദൃഢനിശ്ചയമുണ്ടെങ്കിൽ വൈകല്യം സ്വപ്നങ്ങൾ സാക്ഷാത്കരിക്കുന്നതിൽ നിന്ന് തടയുന്നില്ല.</p>
+            </div>
+        </div>
+        <footer>
+            <p>الْوَحْدَةُ الثَّانِيَةُ · سِرُّ النَّجَاحِ · Standard 7 Arabic</p>
+            <p style="margin-top:6px; opacity:0.8;">Full Unit Summary | All activities, answers, vocabulary & grammar | No logos / personal details</p>
+        </footer>
+    </div>
+</body>
+</html>
